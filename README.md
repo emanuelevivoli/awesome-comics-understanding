@@ -100,6 +100,7 @@ Go check every Layer's tasks image ⬇️.
       
       | **Year** | **Conference / Journal** | **Title** | **Authors** | **Links** |
       |:--------:|:--------------:|:----------------------------------------------------|:---------------------|:---------:|
+      |   2026  |      TVCG      | Hint-AUC: Deterministic Region-based Hint Generation for Line Art Colorization Evaluation | *Madono, Koki et al.* | [📜 Paper](https://doi.org/10.1109/TVCG.2026.3738401), [👨‍💻 Code](https://github.com/MADONOKOUKI/DetFill-with-DHT) |
       |   2023  |      Arxiv      | Inkn'hue: Enhancing Manga Colorization from Multiple Priors with Alignment Multi-Encoder VAE | *Jiramahapokee, Tawin* | [📜 Paper](https://arxiv.org/abs/2311.01804), [👨‍💻 Code](https://github.com/wootwootwootwoot/inknhue) |
       |   2023  |      IEEE Access      | Robust Manga Page Colorization via Coloring Latent Space | *Golyadkin, Maksim et al.* | [📜 Paper](https://ieeexplore.ieee.org/document/10278137) |
       |   2023   |      TVCG      | Shading-Guided Manga Screening from Reference | *Wu, Huisi et al.* | [📜 Paper](https://ieeexplore.ieee.org/document/10143242) |
